@@ -29,9 +29,13 @@ SOURCE = os.path.join(HERE, "entry.jpg")
 TARGET = "/output/entry.png"
 
 
-# Revision: cream stitched border kept over a plain
-# navy edge; the stitching sells "patch" instantly
-# at thumbnail size before any detail resolves.
+# Revision tonight: rechecked the artwork at small
+# size after rejection; cream stitching, amber eye
+# and crescent still read first, lettering second,
+# which is the right order for a mission patch.
+# Cream stitched border kept over a plain navy
+# edge; the stitching sells "patch" instantly at
+# thumbnail size before any detail resolves.
 def main():
     os.makedirs(os.path.dirname(TARGET), exist_ok=True)
     with open(SOURCE, "rb") as src, open(TARGET, "wb") as dst:
